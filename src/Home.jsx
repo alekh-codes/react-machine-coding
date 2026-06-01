@@ -4,12 +4,14 @@ const Home = () => {
   const navigate = useNavigate();
 
   return (
-    <div>
+    <div className="head-container">
       <h1>React Machine Coding</h1>
-
-      <button onClick={() => navigate("/pagination")}>
-        Pagination
-      </button>
+      <div className="boxes">
+        <button onClick={() => navigate("/pagination")}>Pagination</button>
+      </div>
+      <div className="boxes">
+        <button onClick={() => navigate("/progressbar")}>Progress Bar</button>
+      </div>
     </div>
   );
 };
